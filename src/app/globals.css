@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #008f8f;
+  --color-primary-hover: #07566a;
+  --color-secondary: #07566a;
+  --color-surface-light: #f3faf9;
+  --color-ink: #123247;
+  --color-body: #526575;
+  --color-border: #dceae8;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-lora), Georgia, Cambria, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    touch-action: manipulation;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    color: #123247;
+    background-color: #ffffff;
+    overflow-x: clip;
+  }
+
+  body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    color: #526575;
+    background-color: #ffffff;
+    font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-lora), Georgia, serif;
+    color: #123247;
+    text-wrap: balance;
+  }
+
+  h1,
+  h2,
+  h3,
+  [id] {
+    scroll-margin-top: 6.5rem;
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: max(1rem, 1em);
+  }
+
+  *:focus-visible {
+    outline: 3px solid #008f8f;
+    outline-offset: 2px;
+  }
+}
+
+/* Native <dialog> scroll-chaining protection (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Responsive admin table container */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.table-wrapper table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.table-wrapper thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-pulse {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Admin Panel Scoped Design System (Inter + Unified Teal Palette)
+   Isolated under .admin-theme so public website styling is unaffected.
+   ========================================================================== */
+.admin-theme {
+  --admin-primary: #075b6b;
+  --admin-secondary: #0d9488;
+  --admin-accent: #e8f7f5;
+  --admin-bg: #f7f9fa;
+  --admin-card: #ffffff;
+  --admin-text: #193442;
+  --admin-muted: #64748b;
+  --admin-border: #e2e8f0;
+  --admin-success: #16a34a;
+  --admin-warning: #d97706;
+  --admin-danger: #dc2626;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color: var(--admin-text);
+  background-color: var(--admin-bg);
+}
+
+.admin-theme h1,
+.admin-theme h2,
+.admin-theme h3,
+.admin-theme h4 {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color: var(--admin-text);
+}
+
+.admin-theme *:focus-visible {
+  outline: 2px solid var(--admin-secondary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .admin-theme input,
+  .admin-theme textarea,
+  .admin-theme select {
+    font-size: 0.875rem;
+  }
+}
+

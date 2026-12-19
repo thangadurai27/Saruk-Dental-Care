@@ -1,0 +1,21 @@
+<svg width="640" height="520" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clean modern dental care illustration for Saruk Dental Care">
+  <rect width="640" height="520" rx="32" fill="#E6F4F1"/>
+  <circle cx="520" cy="110" r="95" fill="#CFEAE4"/>
+  <circle cx="110" cy="430" r="78" fill="#D9EFEA"/>
+  <rect x="64" y="64" width="512" height="392" rx="28" fill="#FFFFFF" stroke="#C5E3DC" stroke-width="2"/>
+  <rect x="96" y="102" width="196" height="22" rx="11" fill="#E6F4F1"/>
+  <circle cx="112" cy="113" r="6" fill="#0F766E"/>
+  <rect x="128" y="109" width="136" height="8" rx="4" fill="#164E63" fill-opacity="0.75"/>
+  <!-- Stylized clean tooth emblem -->
+  <path d="M320 156C282 156 254 184 254 222C254 258 269 292 278 334C283 356 294 374 306 374C316 374 319 342 320 326C321 342 324 374 334 374C346 374 357 356 362 334C371 292 386 258 386 222C386 184 358 156 320 156Z" fill="#E6F4F1" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M294 198C302 188 318 184 332 188" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="386" cy="164" r="14" fill="#0F766E"/>
+  <path d="M380 164L384 168L392 160" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Info Cards inside illustration -->
+  <rect x="96" y="392" width="208" height="40" rx="12" fill="#E6F4F1"/>
+  <circle cx="120" cy="412" r="8" fill="#0F766E"/>
+  <rect x="138" y="407" width="140" height="10" rx="5" fill="#164E63" fill-opacity="0.7"/>
+  <rect x="336" y="392" width="208" height="40" rx="12" fill="#164E63"/>
+  <circle cx="360" cy="412" r="8" fill="#5EEAD4"/>
+  <rect x="378" y="407" width="140" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
