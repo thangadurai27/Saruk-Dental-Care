@@ -5,6 +5,7 @@ import { ArrowRight, CalendarCheck, Info } from "lucide-react";
 import { DentalLogoIcon, WhatsAppIcon } from "@/components/icons/DentalIcons";
 import { Container, Section, SectionHeader } from "@/components/layout/PageContainer";
 import { PublicShell } from "@/components/layout/PublicShell";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { FeaturedServiceCard } from "@/components/services/FeaturedServiceCard";
 import { ServiceGrid } from "@/components/services/ServiceGrid";
 import { VERIFIED_CLINIC_INFO, getWhatsAppUrl } from "@/config/clinic";
@@ -54,6 +55,12 @@ export default async function ServicesPage() {
 
   return (
     <PublicShell settings={settings}>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+        ]}
+      />
       {/* HERO */}
       <section className="border-b border-[#DCEAE8] bg-[#EAF7F5] py-11 md:py-16">
         <Container>

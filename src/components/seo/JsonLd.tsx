@@ -1,10 +1,12 @@
+import { getSiteUrl } from "@/lib/site-url";
+
 export interface BreadcrumbItem {
   name: string;
   path: string;
 }
 
 export function BreadcrumbJsonLd({ items }: { items: BreadcrumbItem[] }) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarukdentalcare.in";
+  const siteUrl = getSiteUrl();
   const schema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -69,7 +71,7 @@ export function ArticleJsonLd({
   dateModified?: string | null;
   authorName: string;
 }) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarukdentalcare.in";
+  const siteUrl = getSiteUrl();
   const articleUrl = `${siteUrl}/blog/${slug}`;
 
   const schema = {

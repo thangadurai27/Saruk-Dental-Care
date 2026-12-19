@@ -4,6 +4,7 @@ import { AppointmentForm } from "@/components/appointment/AppointmentForm";
 import { WhatsAppIcon } from "@/components/icons/DentalIcons";
 import { Container, Section } from "@/components/layout/PageContainer";
 import { PublicShell } from "@/components/layout/PublicShell";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { OPENING_HOURS_LIST, getWhatsAppUrl } from "@/config/clinic";
 import { getClinicSettings, getPublishedServices } from "@/lib/data";
 
@@ -45,6 +46,12 @@ export default async function AppointmentPage({
 
   return (
     <PublicShell settings={settings}>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Book Appointment", path: "/appointment" },
+        ]}
+      />
       <Section variant="tint" className="border-t-0">
         <Container className="space-y-4">
           <p className="text-[13px] font-bold uppercase tracking-wider text-[#008F8F]">

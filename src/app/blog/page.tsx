@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BlogExplorer } from "@/components/blog/BlogExplorer";
 import { PublicShell } from "@/components/layout/PublicShell";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { getClinicSettings, getPublishedBlogs } from "@/lib/data";
 import type { BlogPost } from "@/types/database";
 
@@ -61,6 +62,12 @@ export default async function BlogPage({
 
   return (
     <PublicShell settings={settings}>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ]}
+      />
       <BlogExplorer posts={posts} initialCategory={category} />
     </PublicShell>
   );

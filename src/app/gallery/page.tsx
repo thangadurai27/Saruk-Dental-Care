@@ -5,6 +5,7 @@ import { ArrowRight, CalendarCheck } from "lucide-react";
 import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 import { Container, Section } from "@/components/layout/PageContainer";
 import { PublicShell } from "@/components/layout/PublicShell";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { getClinicSettings, getPublishedGallery } from "@/lib/data";
 
 export const revalidate = 60;
@@ -37,6 +38,12 @@ export default async function GalleryPage() {
 
   return (
     <PublicShell settings={settings}>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Gallery", path: "/gallery" },
+        ]}
+      />
       {/* SECTION 1 – HERO */}
       <section className="border-b border-[#DCEAE8] bg-[#EAF7F5] py-11 md:py-16">
         <Container>

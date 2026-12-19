@@ -16,6 +16,7 @@ import {
 import { WhatsAppIcon } from "@/components/icons/DentalIcons";
 import { Container, Section } from "@/components/layout/PageContainer";
 import { PublicShell } from "@/components/layout/PublicShell";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { getWhatsAppUrl, VERIFIED_CLINIC_INFO } from "@/config/clinic";
 import { getClinicSettings } from "@/lib/data";
 
@@ -107,6 +108,12 @@ export default async function AboutPage() {
 
   return (
     <PublicShell settings={settings}>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ]}
+      />
       {/* SECTION 1 – HERO */}
       <section className="border-b border-[#DCEAE8] bg-gradient-to-b from-[#EAF7F5] to-[#F5FBFA] py-12 md:py-16 lg:py-20">
         <Container>

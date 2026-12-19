@@ -1,8 +1,9 @@
 import { VERIFIED_CLINIC_INFO } from "@/config/clinic";
+import { getSiteUrl } from "@/lib/site-url";
 import type { ClinicSettings } from "@/types/database";
 
 export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarukdentalcare.in";
+  const siteUrl = getSiteUrl();
 
   const sameAs = [
     VERIFIED_CLINIC_INFO.googleMapsListingUrl,
@@ -10,6 +11,14 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
     settings.social_links?.instagram?.trim(),
     settings.social_links?.youtube?.trim(),
   ].filter((url): url is string => Boolean(url));
+
+  const clinicImage = settings.hero_image_url?.trim()
+    ? settings.hero_image_url.trim()
+    : `${siteUrl}/images/hero/hero-dental-patient.webp`;
+
+  const clinicLogo = settings.logo_url?.trim()
+    ? settings.logo_url.trim()
+    : `${siteUrl}/icon.svg`;
 
   const schema = {
     "@context": "https://schema.org",
@@ -19,8 +28,14 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
         "@id": `${siteUrl}/#dentist`,
         name: settings.clinic_name,
         url: siteUrl,
+        image: clinicImage,
+        logo: {
+          "@type": "ImageObject",
+          url: clinicLogo,
+        },
         telephone: settings.phone,
         hasMap: VERIFIED_CLINIC_INFO.googleMapsListingUrl,
+        mainEntityOfPage: { "@id": `${siteUrl}/#webpage` },
         address: {
           "@type": "PostalAddress",
           streetAddress:
@@ -68,6 +83,19 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
         "@id": `${siteUrl}/#website`,
         url: siteUrl,
         name: settings.clinic_name,
+        publisher: { "@id": `${siteUrl}/#dentist` },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${siteUrl}/#webpage`,
+        url: siteUrl,
+        name: `${settings.clinic_name} | Dental Clinic in Kinathukadavu Near Pollachi`,
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        about: { "@id": `${siteUrl}/#dentist` },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: clinicImage,
+        },
       },
     ],
   };

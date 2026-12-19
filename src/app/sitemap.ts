@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getPublishedBlogs, getPublishedServices } from "@/lib/data";
+import { getSiteUrl } from "@/lib/site-url";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sarukdentalcare.in";
+  const siteUrl = getSiteUrl();
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -14,6 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/blog",
     "/appointment",
     "/contact",
+    "/privacy",
   ].map((route) => ({
     url: `${siteUrl}${route}`,
     lastModified: now,

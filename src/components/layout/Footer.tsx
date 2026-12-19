@@ -347,6 +347,12 @@ export function Footer({ settings }: { settings: ClinicSettings }) {
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
+              href="/privacy"
+              className="text-white/75 transition-colors hover:text-white"
+            >
+              Privacy Policy
+            </Link>
+            <Link
               href="/admin/login"
               className="text-white/75 transition-colors hover:text-white"
             >

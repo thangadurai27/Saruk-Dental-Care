@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     absolute: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
   },
   description:
-    "Looking for a dental clinic in Kinathukadavu near Pollachi? Visit Saruk Dental Care for professional dental care. Contact us to book an appointment.",
+    "Visit Saruk Dental Care in Kinathukadavu for dental consultations and available dental treatments. Contact us to enquire or book an appointment.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
@@ -65,6 +65,11 @@ export const metadata: Metadata = {
 };
 
 const HOME_FAQS = [
+  {
+    question: "What is Saruk Dental Care?",
+    answer:
+      "Saruk Dental Care is a patient-focused dental clinic in Kinathukadavu, Tamil Nadu, offering dental consultations and routine oral healthcare with transparent communication and strict hygiene standards.",
+  },
   {
     question: "Where is Saruk Dental Care located?",
     answer:
@@ -118,7 +123,7 @@ export default async function HomePage() {
               </p>
 
               <h1 className="font-serif text-[clamp(1.85rem,3.4vw,3.15rem)] font-bold leading-[1.12] tracking-tight text-[#123247]">
-                Saruk Dental Care – Your Trusted Dental Clinic in Kinathukadavu
+                Saruk Dental Care – Dental Clinic in Kinathukadavu
               </h1>
 
               <p className="max-w-xl text-[15px] leading-[1.65] text-[#526575] sm:text-base">
