@@ -44,23 +44,32 @@ export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
+    absolute: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
   },
   description:
-    "Visit Saruk Dental Care in Kinathukadavu for dental consultations and available dental treatments. Contact us to enquire or book an appointment.",
+    "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
+    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     description:
-      "Looking for a dental clinic in Kinathukadavu near Pollachi? Visit Saruk Dental Care for gentle, transparent dental care. Open 7 days a week.",
+      "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
     url: "/",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Saruk Dental Care – Best Dental Clinic in Kinathukadavu",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
+    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     description:
-      "Visit Saruk Dental Care in Kinathukadavu near Pollachi for gentle, transparent dental care. Call +91 85080 06117.",
+      "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments and comfortable care. Open 7 days a week.",
+    images: ["/og-image.png"],
   },
 };
 
@@ -244,6 +253,15 @@ export default async function HomePage() {
             eyebrow="Why Choose Us"
             title={`Why Choose ${settings.clinic_name}?`}
             description="Consistent clinical standards focused on comfort, safety, and honest dental communication."
+            action={
+              <Link
+                href="/about"
+                className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#008F8F] hover:text-[#07566A] hover:underline underline-offset-4"
+              >
+                <span>About Our Clinic</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            }
           />
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -410,6 +428,13 @@ export default async function HomePage() {
                     className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-[#008F8F] px-4 text-[13.5px] font-semibold text-white transition-colors hover:bg-[#07566A]"
                   >
                     <span>Contact &amp; Map</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    href="/blog"
+                    className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-[#DCEAE8] bg-[#F3FAF9] px-4 text-[13.5px] font-semibold text-[#07566A] transition-colors hover:border-[#008F8F]"
+                  >
+                    <span>Oral Health Blog</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </div>

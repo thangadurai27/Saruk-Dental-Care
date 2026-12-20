@@ -29,33 +29,34 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Saruk Dental Care | Dental Clinic in Kinathukadavu, Tamil Nadu",
+    default: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     template: "%s | Saruk Dental Care",
   },
   description:
-    "Saruk Dental Care in Kinathukadavu, Tamil Nadu — rated 4.9/5 on Google (18 reviews). Request dental appointments online, view clinic hours, or connect on WhatsApp.",
-  keywords: [
-    "Saruk Dental Care",
-    "Dental Clinic in Kinathukadavu",
-    "Best Dental Clinic in Kinathukadavu",
-    "Dentist in Kinathukadavu",
-    "Dental Clinic Near Pollachi",
-    "Best Dentist Near Pollachi",
-  ],
+    "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
     siteName: "Saruk Dental Care",
-    title: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
+    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     description:
-      "Looking for a dental clinic in Kinathukadavu near Pollachi? Visit Saruk Dental Care for gentle, transparent dental care. Open 7 days a week.",
+      "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Saruk Dental Care – Dental Clinic in Kinathukadavu, Tamil Nadu",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saruk Dental Care | Dental Clinic in Kinathukadavu Near Pollachi",
+    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     description:
-      "Trusted dental clinic in Kinathukadavu near Pollachi. Request an appointment online or call +91 85080 06117.",
+      "Trusted dental clinic in Kinathukadavu. Open 7 days a week. Request an appointment online or call +91 85080 06117.",
+    images: ["/og-image.png"],
   },
   ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
     ? {
@@ -65,9 +66,16 @@ export const metadata: Metadata = {
       }
     : {}),
   icons: {
-    icon: "/icon.svg",
-    shortcut: "/icon.svg",
-    apple: "/icon.svg",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
   robots: {
     index: true,

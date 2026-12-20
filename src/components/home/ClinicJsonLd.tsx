@@ -18,15 +18,17 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
 
   const clinicLogo = settings.logo_url?.trim()
     ? settings.logo_url.trim()
-    : `${siteUrl}/icon.svg`;
+    : `${siteUrl}/favicon.svg`;
 
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Dentist",
+        "@type": ["Dentist", "Organization"],
         "@id": `${siteUrl}/#dentist`,
         name: settings.clinic_name,
+        alternateName: "Saruk Dental Clinic",
+        legalName: settings.clinic_name,
         url: siteUrl,
         image: clinicImage,
         logo: {
