@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
   alternates: { canonical: "/" },
   openGraph: {
+    siteName: "Saruk Dental Care",
     title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     description:
       "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments, experienced care, and comfortable services for the whole family. Open 7 days a week.",
