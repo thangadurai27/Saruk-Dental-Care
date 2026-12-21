@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Calendar, Clock, MapPin, Menu, Phone, X } from "lucide-react";
-import { SarukLogo } from "@/components/brand/SarukLogo";
 import { Container } from "@/components/layout/PageContainer";
 import { cn } from "@/lib/utils";
 import type { SocialLinks } from "@/types/database";
@@ -95,36 +94,23 @@ export function Navbar({
       {/* Level 2: Main Navigation */}
       <Container className="flex h-[72px] items-center justify-between gap-3">
         <Link href="/" className="flex min-w-0 flex-1 items-center gap-3 lg:flex-none">
-          {logoUrl ? (
-            <>
-              <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#DCEAE8] bg-white">
-                <Image
-                  src={logoUrl}
-                  alt={`${clinicName} logo`}
-                  fill
-                  sizes="40px"
-                  className="object-contain p-0.5"
-                />
-              </span>
-              <span className="min-w-0 leading-tight">
-                <span className="block truncate text-[16px] font-bold tracking-tight text-[#0C2D48] sm:text-[18px]">
-                  {clinicName}
-                </span>
-                <span className="mt-0.5 block truncate text-[10px] font-semibold uppercase tracking-[0.07em] text-[#0D9488] sm:text-[10.5px] sm:tracking-[0.09em]">
-                  Healthy Smile • Better Life
-                </span>
-              </span>
-            </>
-          ) : (
-            <SarukLogo
-              name={clinicName}
-              tagline="Healthy Smile • Better Life"
-              tone="light"
-              markVariant="badge"
-              size="default"
-              className="max-w-full"
+          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#DCEAE8] bg-white">
+            <Image
+              src={logoUrl || "/images/brand/saruk-logo.png"}
+              alt={`${clinicName} logo`}
+              fill
+              sizes="40px"
+              className="object-contain p-0.5"
             />
-          )}
+          </span>
+          <span className="min-w-0 leading-tight">
+            <span className="block truncate text-[16px] font-bold tracking-tight text-[#0C2D48] sm:text-[18px]">
+              {clinicName}
+            </span>
+            <span className="mt-0.5 block truncate text-[10px] font-semibold uppercase tracking-[0.07em] text-[#0D9488] sm:text-[10.5px] sm:tracking-[0.09em]">
+              Healthy Smile • Better Life
+            </span>
+          </span>
         </Link>
 
         {/* Desktop Nav */}

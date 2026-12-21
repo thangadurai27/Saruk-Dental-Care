@@ -18,7 +18,7 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
 
   const clinicLogo = settings.logo_url?.trim()
     ? settings.logo_url.trim()
-    : `${siteUrl}/favicon.svg`;
+    : `${siteUrl}/images/brand/saruk-logo.png`;
 
   const schema = {
     "@context": "https://schema.org",

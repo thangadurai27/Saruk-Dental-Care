@@ -10,7 +10,6 @@ import {
   Phone,
   Star,
 } from "lucide-react";
-import { SarukLogo } from "@/components/brand/SarukLogo";
 import {
   FacebookIcon,
   InstagramIcon,
@@ -153,36 +152,25 @@ export function Footer({ settings }: { settings: ClinicSettings }) {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Column 1: Clinic Branding & Rating */}
           <div className="space-y-4 lg:col-span-4">
-            {settings.logo_url ? (
-              <Link href="/" className="inline-flex items-center gap-3">
-                <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/20 bg-white">
-                  <Image
-                    src={settings.logo_url}
-                    alt={`${settings.clinic_name} logo`}
-                    fill
-                    sizes="44px"
-                    className="object-contain p-1"
-                  />
-                </span>
-                <span className="leading-tight">
-                  <span className="block text-[18px] font-bold tracking-tight text-white">
-                    {settings.clinic_name}
-                  </span>
-                  <span className="mt-0.5 block text-[10.5px] font-semibold uppercase tracking-[0.09em] text-[#5EEAD4]">
-                    HEALTHY SMILE • BETTER LIFE
-                  </span>
-                </span>
-              </Link>
-            ) : (
-              <Link href="/" className="inline-block">
-                <SarukLogo
-                  name={settings.clinic_name}
-                  tagline="HEALTHY SMILE • BETTER LIFE"
-                  tone="dark"
-                  size="default"
+            <Link href="/" className="inline-flex items-center gap-3">
+              <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/20 bg-white">
+                <Image
+                  src={settings.logo_url || "/images/brand/saruk-logo.png"}
+                  alt={`${settings.clinic_name} logo`}
+                  fill
+                  sizes="44px"
+                  className="object-contain p-0.5"
                 />
-              </Link>
-            )}
+              </span>
+              <span className="leading-tight">
+                <span className="block text-[18px] font-bold tracking-tight text-white">
+                  {settings.clinic_name}
+                </span>
+                <span className="mt-0.5 block text-[10.5px] font-semibold uppercase tracking-[0.09em] text-[#5EEAD4]">
+                  HEALTHY SMILE • BETTER LIFE
+                </span>
+              </span>
+            </Link>
 
             <p className="max-w-sm text-[14px] leading-[1.65] text-white/80">
               Gentle, transparent, and patient-focused oral healthcare serving
