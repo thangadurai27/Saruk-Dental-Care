@@ -28,6 +28,7 @@ const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  applicationName: "Saruk Dental Care",
   title: {
     default: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     template: "%s | Saruk Dental Care",
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
+    title: "Saruk Dental Care",
     description:
       "Trusted dental clinic in Kinathukadavu. Open 7 days a week. Request an appointment online or call +91 85080 06117.",
     images: ["/og-image.png"],
@@ -68,6 +69,9 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
       { url: "/favicon-512x512.png", sizes: "512x512", type: "image/png" },
     ],
     shortcut: "/favicon.ico",

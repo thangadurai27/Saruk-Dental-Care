@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
+    title: "Saruk Dental Care",
     description:
       "Looking for trusted dental care in Kinathukadavu? Visit Saruk Dental Care for quality dental treatments and comfortable care. Open 7 days a week.",
     images: ["/og-image.png"],

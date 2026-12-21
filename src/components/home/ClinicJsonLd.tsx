@@ -27,7 +27,7 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
         "@type": ["Dentist", "Organization"],
         "@id": `${siteUrl}/#dentist`,
         name: settings.clinic_name,
-        alternateName: "Saruk Dental Clinic",
+        alternateName: "Saruk Dental Care Dental Clinic",
         legalName: settings.clinic_name,
         url: siteUrl,
         image: clinicImage,
@@ -85,7 +85,7 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
         name: "Saruk Dental Care",
-        alternateName: "Saruk Dental Clinic",
+        alternateName: "Saruk Dental Care Dental Clinic",
         publisher: { "@id": `${siteUrl}/#dentist` },
       },
       {
