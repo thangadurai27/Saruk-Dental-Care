@@ -85,10 +85,7 @@ export function ClinicJsonLd({ settings }: { settings: ClinicSettings }) {
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
         name: "Saruk Dental Care",
-        alternateName: [
-          "Saruk Dental Care Dental Clinic",
-          "saruk-dental-care.vercel.app",
-        ],
+        alternateName: "Saruk Dental Care Clinic",
         publisher: { "@id": `${siteUrl}/#dentist` },
       },
       {
