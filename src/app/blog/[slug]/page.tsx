@@ -63,8 +63,11 @@ export async function generateMetadata({
   const post = await resolveBlogPost(slug);
   if (!post) return { title: "Article Not Found" };
 
+  const rawTitle = post.meta_title || post.title;
+  const hasBrandSuffix = /\|\s*saruk dental care$/i.test(rawTitle.trim());
+
   return {
-    title: post.meta_title || post.title,
+    title: hasBrandSuffix ? { absolute: rawTitle.trim() } : rawTitle.trim(),
     description: post.meta_description || post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
