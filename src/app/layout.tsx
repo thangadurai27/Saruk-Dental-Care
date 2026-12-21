@@ -29,6 +29,7 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: "Saruk Dental Care",
+  manifest: "/manifest.json",
   title: {
     default: "Saruk Dental Care | Best Dental Clinic in Kinathukadavu",
     template: "%s | Saruk Dental Care",
